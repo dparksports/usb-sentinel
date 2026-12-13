@@ -112,6 +112,8 @@ Device Installation Restrictions (`Prevent installation of devices not described
 policy settings` + allow your hardware IDs), Microsoft Defender for Device Control, and
 consider blocking RNDIS explicitly.
 
-## License
+---
 
-Licensed under the [Apache License 2.0](LICENSE).
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
